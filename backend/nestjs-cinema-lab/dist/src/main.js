@@ -14,8 +14,8 @@ async function bootstrap() {
         transform: true,
     }));
     const config = new swagger_1.DocumentBuilder()
-        .setTitle('Cinema Lab API')
-        .setDescription('API RESTful para gerenciamento de usuários, perfis e endereços.')
+        .setTitle('API de Gerenciamento de Usuários, Perfis e Endereços')
+        .setDescription('API REST para gerenciamento de usuários, perfis e endereços.<br><br>Aluno: André De Bem Zanella.')
         .setVersion('1.0.0')
         .build();
     const document = swagger_1.SwaggerModule.createDocument(app, config);
